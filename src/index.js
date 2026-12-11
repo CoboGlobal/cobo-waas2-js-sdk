@@ -219,6 +219,7 @@ import DestinationSource from './model/DestinationSource';
 import DestinationType from './model/DestinationType';
 import DestinationWalletAddressDetail from './model/DestinationWalletAddressDetail';
 import DestinationWalletType from './model/DestinationWalletType';
+import DispositionAutoFuel from './model/DispositionAutoFuel';
 import DispositionEventData from './model/DispositionEventData';
 import DispositionQueryResponse from './model/DispositionQueryResponse';
 import DispositionResponse from './model/DispositionResponse';
@@ -494,6 +495,7 @@ import PaymentPayoutBankAccountTarget from './model/PaymentPayoutBankAccountTarg
 import PaymentPayoutDetail from './model/PaymentPayoutDetail';
 import PaymentPayoutEvent from './model/PaymentPayoutEvent';
 import PaymentPayoutItem from './model/PaymentPayoutItem';
+import PaymentPayoutNotice from './model/PaymentPayoutNotice';
 import PaymentPayoutParam from './model/PaymentPayoutParam';
 import PaymentPayoutRecipientInfo from './model/PaymentPayoutRecipientInfo';
 import PaymentPayoutRequestedTarget from './model/PaymentPayoutRequestedTarget';
@@ -959,7 +961,7 @@ import WalletsMPCWalletsApi from './api/WalletsMPCWalletsApi';
 * </pre>
 * </p>
 * @module index
-* @version 1.47.0
+* @version 1.48.0
 */
 export {
     Env,
@@ -2206,6 +2208,12 @@ export {
      * @property {module:model/DestinationWalletType}
      */
     DestinationWalletType,
+
+    /**
+     * The DispositionAutoFuel model constructor.
+     * @property {module:model/DispositionAutoFuel}
+     */
+    DispositionAutoFuel,
 
     /**
      * The DispositionEventData model constructor.
@@ -3856,6 +3864,12 @@ export {
      * @property {module:model/PaymentPayoutItem}
      */
     PaymentPayoutItem,
+
+    /**
+     * The PaymentPayoutNotice model constructor.
+     * @property {module:model/PaymentPayoutNotice}
+     */
+    PaymentPayoutNotice,
 
     /**
      * The PaymentPayoutParam model constructor.

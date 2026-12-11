@@ -10,6 +10,7 @@
  */
 
 import ApiClient from '../ApiClient';
+import DispositionAutoFuel from './DispositionAutoFuel';
 
 /**
  * The RefundDisposition model module.
@@ -65,6 +66,9 @@ class RefundDisposition {
             }
             if (data.hasOwnProperty('description')) {
                 obj['description'] = ApiClient.convertToType(data['description'], 'String');
+            }
+            if (data.hasOwnProperty('auto_fuel')) {
+                obj['auto_fuel'] = DispositionAutoFuel.constructFromObject(data['auto_fuel']);
             }
         }
         return obj;
@@ -140,6 +144,11 @@ RefundDisposition.prototype['category_names'] = undefined;
  * @member {String} description
  */
 RefundDisposition.prototype['description'] = undefined;
+
+/**
+ * @member {module:model/DispositionAutoFuel} auto_fuel
+ */
+RefundDisposition.prototype['auto_fuel'] = undefined;
 
 
 

@@ -446,6 +446,16 @@ import {ApiClient, Env} from "../../src/index.js";
         //});
       });
     });
+    describe('getPayoutNoticeById', function() {
+      it('should call getPayoutNoticeById successfully', function() {
+        //uncomment below and update the code to test getPayoutNoticeById
+        //instance.getPayoutNoticeById().then(function(data) {
+        //    console.log(data);
+        //}, function(error) {
+        //    console.error(error);
+        //});
+      });
+    });
     describe('getPspBalance', function() {
       it('should call getPspBalance successfully', function() {
         //uncomment below and update the code to test getPspBalance

@@ -216,6 +216,7 @@ docs/DestinationWalletAddressDetail.md
 docs/DestinationWalletType.md
 docs/DevelopersApi.md
 docs/DevelopersWebhooksApi.md
+docs/DispositionAutoFuel.md
 docs/DispositionEventData.md
 docs/DispositionQueryResponse.md
 docs/DispositionResponse.md
@@ -496,6 +497,7 @@ docs/PaymentPayoutBankAccountTarget.md
 docs/PaymentPayoutDetail.md
 docs/PaymentPayoutEvent.md
 docs/PaymentPayoutItem.md
+docs/PaymentPayoutNotice.md
 docs/PaymentPayoutParam.md
 docs/PaymentPayoutRecipientInfo.md
 docs/PaymentPayoutRequestedTarget.md
@@ -1156,6 +1158,7 @@ src/model/DestinationSource.js
 src/model/DestinationType.js
 src/model/DestinationWalletAddressDetail.js
 src/model/DestinationWalletType.js
+src/model/DispositionAutoFuel.js
 src/model/DispositionEventData.js
 src/model/DispositionQueryResponse.js
 src/model/DispositionResponse.js
@@ -1431,6 +1434,7 @@ src/model/PaymentPayoutBankAccountTarget.js
 src/model/PaymentPayoutDetail.js
 src/model/PaymentPayoutEvent.js
 src/model/PaymentPayoutItem.js
+src/model/PaymentPayoutNotice.js
 src/model/PaymentPayoutParam.js
 src/model/PaymentPayoutRecipientInfo.js
 src/model/PaymentPayoutRequestedTarget.js
@@ -2070,6 +2074,7 @@ test/model/DestinationSource.spec.js
 test/model/DestinationType.spec.js
 test/model/DestinationWalletAddressDetail.spec.js
 test/model/DestinationWalletType.spec.js
+test/model/DispositionAutoFuel.spec.js
 test/model/DispositionEventData.spec.js
 test/model/DispositionQueryResponse.spec.js
 test/model/DispositionResponse.spec.js
@@ -2345,6 +2350,7 @@ test/model/PaymentPayoutBankAccountTarget.spec.js
 test/model/PaymentPayoutDetail.spec.js
 test/model/PaymentPayoutEvent.spec.js
 test/model/PaymentPayoutItem.spec.js
+test/model/PaymentPayoutNotice.spec.js
 test/model/PaymentPayoutParam.spec.js
 test/model/PaymentPayoutRecipientInfo.spec.js
 test/model/PaymentPayoutRequestedTarget.spec.js

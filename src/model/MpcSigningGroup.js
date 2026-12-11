@@ -93,7 +93,7 @@ MpcSigningGroup.RequiredProperties = ["used_key_share_holder_group_id"];
 MpcSigningGroup.prototype['used_key_share_holder_group_id'] = undefined;
 
 /**
- * The ID of the TSS Nodes that are required to participate in the signature.
+ * The ID of the TSS Nodes that are required to participate in the signature.  <Note>This field is deprecated. Any value you provide will be ignored and have no effect.</Note> 
  * @member {Array.<String>} used_tss_node_ids
  */
 MpcSigningGroup.prototype['used_tss_node_ids'] = undefined;

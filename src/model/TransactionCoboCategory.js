@@ -319,6 +319,20 @@ export default class TransactionCoboCategory {
 
     
         /**
+         * value: "AutoFuelingBatch"
+         * @const
+         */
+        "AutoFuelingBatch" = "AutoFuelingBatch";
+
+    
+        /**
+         * value: "PaymentAutoSweep"
+         * @const
+         */
+        "PaymentAutoSweep" = "PaymentAutoSweep";
+
+    
+        /**
          * value: "unknown_default_open_api"
          * @const
          */

@@ -26,7 +26,7 @@
   var instance;
 
   beforeEach(function() {
-    instance = new CoboWaas2.ListTopUpPayerAccounts200Response();
+    instance = new CoboWaas2.PaymentPayoutNotice();
   });
 
   var getProperty = function(object, getter, property) {
@@ -45,22 +45,16 @@
       object[property] = value;
   }
 
-  describe('ListTopUpPayerAccounts200Response', function() {
-    it('should create an instance of ListTopUpPayerAccounts200Response', function() {
-      // uncomment below and update the code to test ListTopUpPayerAccounts200Response
-      //var instance = new CoboWaas2.ListTopUpPayerAccounts200Response();
-      //expect(instance).to.be.a(CoboWaas2.ListTopUpPayerAccounts200Response);
+  describe('PaymentPayoutNotice', function() {
+    it('should create an instance of PaymentPayoutNotice', function() {
+      // uncomment below and update the code to test PaymentPayoutNotice
+      //var instance = new CoboWaas2.PaymentPayoutNotice();
+      //expect(instance).to.be.a(CoboWaas2.PaymentPayoutNotice);
     });
 
-    it('should have the property data (base name: "data")', function() {
-      // uncomment below and update the code to test the property data
-      //var instance = new CoboWaas2.ListTopUpPayerAccounts200Response();
-      //expect(instance).to.be();
-    });
-
-    it('should have the property pagination (base name: "pagination")', function() {
-      // uncomment below and update the code to test the property pagination
-      //var instance = new CoboWaas2.ListTopUpPayerAccounts200Response();
+    it('should have the property notice_url (base name: "notice_url")', function() {
+      // uncomment below and update the code to test the property notice_url
+      //var instance = new CoboWaas2.PaymentPayoutNotice();
       //expect(instance).to.be();
     });
 

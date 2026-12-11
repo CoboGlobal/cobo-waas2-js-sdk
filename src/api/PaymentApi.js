@@ -99,6 +99,7 @@ import PaymentEstimateFee201Response from '../model/PaymentEstimateFee201Respons
 import PaymentEstimateFeeRequest from '../model/PaymentEstimateFeeRequest';
 import PaymentPayout from '../model/PaymentPayout';
 import PaymentPayoutDetail from '../model/PaymentPayoutDetail';
+import PaymentPayoutNotice from '../model/PaymentPayoutNotice';
 import PaymentUploadFileV2 from '../model/PaymentUploadFileV2';
 import PaymentUploadedFile from '../model/PaymentUploadedFile';
 import PspBalance from '../model/PspBalance';
@@ -2251,6 +2252,57 @@ export default class PaymentApi {
      */
     getPayoutById(payout_id) {
       return this.getPayoutByIdWithHttpInfo(payout_id)
+        .then(function(response_and_data) {
+          return response_and_data.data;
+        });
+    }
+
+
+    /**
+     * Get payout notice URL
+     * This operation retrieves the notice URL of a specified payout. 
+     * @param {String} payout_id The payout ID.
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with an object containing data of type {@link module:model/PaymentPayoutNotice} and HTTP response
+     */
+    getPayoutNoticeByIdWithHttpInfo(payout_id) {
+      let postBody = null;
+      if (postBody && postBody.toJSON) {
+          postBody = postBody.toJSON()
+      }
+      // verify the required parameter 'payout_id' is set
+      if (payout_id === undefined || payout_id === null) {
+        throw new Error("Missing the required parameter 'payout_id' when calling getPayoutNoticeById");
+      }
+
+      let pathParams = {
+        'payout_id': payout_id
+      };
+      let queryParams = {
+      };
+      let headerParams = {
+      };
+      let formParams = {
+      };
+
+      let authNames = ['OAuth2', 'CoboAuth'];
+      let contentTypes = [];
+      let accepts = ['application/json'];
+      let returnType = PaymentPayoutNotice;
+      return this.apiClient.callApi(
+        '/payments/payouts/{payout_id}/notice', 'GET',
+        pathParams, queryParams, headerParams, formParams, postBody,
+        authNames, contentTypes, accepts, returnType, null
+      );
+    }
+
+    /**
+     * Get payout notice URL
+     * This operation retrieves the notice URL of a specified payout. 
+     * @param {String} payout_id The payout ID.
+     * @return {Promise} a {@link https://www.promisejs.org/|Promise}, with data of type {@link module:model/PaymentPayoutNotice}
+     */
+    getPayoutNoticeById(payout_id) {
+      return this.getPayoutNoticeByIdWithHttpInfo(payout_id)
         .then(function(response_and_data) {
           return response_and_data.data;
         });

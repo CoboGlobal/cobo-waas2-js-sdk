@@ -10,6 +10,7 @@
  */
 
 import ApiClient from '../ApiClient';
+import DispositionAutoFuel from './DispositionAutoFuel';
 
 /**
  * The IsolateDisposition model module.
@@ -65,6 +66,9 @@ class IsolateDisposition {
             }
             if (data.hasOwnProperty('description')) {
                 obj['description'] = ApiClient.convertToType(data['description'], 'String');
+            }
+            if (data.hasOwnProperty('auto_fuel')) {
+                obj['auto_fuel'] = DispositionAutoFuel.constructFromObject(data['auto_fuel']);
             }
         }
         return obj;
@@ -140,6 +144,11 @@ IsolateDisposition.prototype['category_names'] = undefined;
  * @member {String} description
  */
 IsolateDisposition.prototype['description'] = undefined;
+
+/**
+ * @member {module:model/DispositionAutoFuel} auto_fuel
+ */
+IsolateDisposition.prototype['auto_fuel'] = undefined;
 
 
 
