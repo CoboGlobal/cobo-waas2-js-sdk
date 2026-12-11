@@ -44,11 +44,11 @@
       object[property] = value;
   }
 
-  describe('MerchantKycStatus', function() {
-    it('should create an instance of MerchantKycStatus', function() {
-      // uncomment below and update the code to test MerchantKycStatus
-      //var instance = new CoboWaas2.MerchantKycStatus();
-      //expect(instance).to.be.a(CoboWaas2.MerchantKycStatus);
+  describe('DispositionAutoFuel', function() {
+    it('should create an instance of DispositionAutoFuel', function() {
+      // uncomment below and update the code to test DispositionAutoFuel
+      //var instance = new CoboWaas2.DispositionAutoFuel();
+      //expect(instance).to.be.a(CoboWaas2.DispositionAutoFuel);
     });
 
   });

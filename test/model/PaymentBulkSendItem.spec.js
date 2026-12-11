@@ -106,6 +106,12 @@
       //expect(instance).to.be();
     });
 
+    it('should have the property transactions (base name: "transactions")', function() {
+      // uncomment below and update the code to test the property transactions
+      //var instance = new CoboWaas2.PaymentBulkSendItem();
+      //expect(instance).to.be();
+    });
+
   });
 
 }));

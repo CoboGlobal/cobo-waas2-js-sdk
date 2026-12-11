@@ -12,6 +12,7 @@
 import ApiClient from '../ApiClient';
 import PaymentBulkSendItemStatus from './PaymentBulkSendItemStatus';
 import PaymentBulkSendItemValidationStatus from './PaymentBulkSendItemValidationStatus';
+import PaymentTransaction from './PaymentTransaction';
 
 /**
  * The PaymentBulkSendItem model module.
@@ -85,6 +86,9 @@ class PaymentBulkSendItem {
             if (data.hasOwnProperty('failed_reason')) {
                 obj['failed_reason'] = ApiClient.convertToType(data['failed_reason'], 'String');
             }
+            if (data.hasOwnProperty('transactions')) {
+                obj['transactions'] = ApiClient.convertToType(data['transactions'], [PaymentTransaction]);
+            }
         }
         return obj;
     }
@@ -128,6 +132,16 @@ class PaymentBulkSendItem {
         // ensure the json data is a string
         if (data['failed_reason'] && !(typeof data['failed_reason'] === 'string' || data['failed_reason'] instanceof String)) {
             throw new Error("Expected the field `failed_reason` to be a primitive type in the JSON string but got " + data['failed_reason']);
+        }
+        if (data['transactions']) { // data not null
+            // ensure the json data is an array
+            if (!Array.isArray(data['transactions'])) {
+                throw new Error("Expected the field `transactions` to be an array in the JSON data but got " + data['transactions']);
+            }
+            // validate the optional field `transactions` (array)
+            for (const item of data['transactions']) {
+                PaymentTransaction.validateJSON(item);
+            };
         }
 
         return true;
@@ -189,6 +203,12 @@ PaymentBulkSendItem.prototype['validation_status'] = undefined;
  * @member {String} failed_reason
  */
 PaymentBulkSendItem.prototype['failed_reason'] = undefined;
+
+/**
+ * An array of transactions associated with this bulk send item.
+ * @member {Array.<module:model/PaymentTransaction>} transactions
+ */
+PaymentBulkSendItem.prototype['transactions'] = undefined;
 
 
 

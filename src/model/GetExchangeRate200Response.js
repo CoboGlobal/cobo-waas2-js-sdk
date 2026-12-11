@@ -21,7 +21,7 @@ class GetExchangeRate200Response {
      * @alias module:model/GetExchangeRate200Response
      * @param token_id {String} The token ID, which identifies the cryptocurrency.
      * @param currency {String} The fiat currency.
-     * @param rate {String} The current exchange rate between the specified currency pair. Expressed as the amount of fiat currency per one unit of cryptocurrency. For example, if the cryptocurrency is USDT and the fiat currency is USD, a rate of \"0.99\" means 1 USDT = 0.99 USD.
+     * @param rate {String} The current exchange rate between the specified currency pair. Expressed as the amount of fiat currency per one unit of cryptocurrency. For example, if the cryptocurrency is USDT and the fiat currency is USD, a rate of \"0.9986122299\" means 1 USDT = 0.9986122299 USD.
      */
     constructor(token_id, currency, rate) { 
         
@@ -109,7 +109,7 @@ GetExchangeRate200Response.prototype['token_id'] = undefined;
 GetExchangeRate200Response.prototype['currency'] = undefined;
 
 /**
- * The current exchange rate between the specified currency pair. Expressed as the amount of fiat currency per one unit of cryptocurrency. For example, if the cryptocurrency is USDT and the fiat currency is USD, a rate of \"0.99\" means 1 USDT = 0.99 USD.
+ * The current exchange rate between the specified currency pair. Expressed as the amount of fiat currency per one unit of cryptocurrency. For example, if the cryptocurrency is USDT and the fiat currency is USD, a rate of \"0.9986122299\" means 1 USDT = 0.9986122299 USD.
  * @member {String} rate
  */
 GetExchangeRate200Response.prototype['rate'] = undefined;

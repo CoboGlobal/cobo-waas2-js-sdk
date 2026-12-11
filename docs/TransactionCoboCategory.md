@@ -89,6 +89,10 @@
 
 * `TrxRecharge` (value: `"TrxRecharge"`)
 
+* `AutoFuelingBatch` (value: `"AutoFuelingBatch"`)
+
+* `PaymentAutoSweep` (value: `"PaymentAutoSweep"`)
+
 * `unknown_default_open_api` (value: `"unknown_default_open_api"`)
 
 

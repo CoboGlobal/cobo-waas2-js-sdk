@@ -11,17 +11,24 @@
 
 import ApiClient from '../ApiClient';
 /**
-* Enum class SmartContractWalletType.
+* Enum class DispositionAutoFuel.
 * @enum {}
 * @readonly
 */
-export default class SmartContractWalletType {
+export default class DispositionAutoFuel {
     
         /**
-         * value: "Safe{Wallet}"
+         * value: "ProActiveAutoFuel"
          * @const
          */
-        "Safe{Wallet}" = "Safe{Wallet}";
+        "ProActiveAutoFuel" = "ProActiveAutoFuel";
+
+    
+        /**
+         * value: "DisableAutoFuel"
+         * @const
+         */
+        "DisableAutoFuel" = "DisableAutoFuel";
 
     
         /**
@@ -33,9 +40,9 @@ export default class SmartContractWalletType {
     
 
     /**
-    * Returns a <code>SmartContractWalletType</code> enum value from a Javascript object name.
+    * Returns a <code>DispositionAutoFuel</code> enum value from a Javascript object name.
     * @param {Object} data The plain JavaScript object containing the name of the enum value.
-    * @return {module:model/SmartContractWalletType} The enum <code>SmartContractWalletType</code> value.
+    * @return {module:model/DispositionAutoFuel} The enum <code>DispositionAutoFuel</code> value.
     */
     static constructFromObject(object) {
         return object;

@@ -9,5 +9,6 @@ Name | Type | Description | Notes
 **disposition_amount** | **String** | The amount to be isolated from the original transaction, specified as a numeric string. This value cannot exceed the total amount of the original transaction.  | 
 **category_names** | **[String]** | Custom categories to identify and track this isolation transaction. Used for transaction classification and reporting. | [optional] 
 **description** | **String** | Additional notes or description for the isolation. | [optional] 
+**auto_fuel** | [**DispositionAutoFuel**](DispositionAutoFuel.md) |  | [optional] 
 
 
